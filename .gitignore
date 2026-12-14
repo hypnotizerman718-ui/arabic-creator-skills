@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+video-reads/
+reel-check-data/
+*.mp4
+*.wav
