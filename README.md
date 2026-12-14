@@ -15,6 +15,7 @@ analyze a competitor, test a business idea before you build it, and more. Free l
 | [account-analysis](skills/account-analysis) | Competitor teardown from public data: Meta Ad Library, content numbers and outliers, top videos dissected, funnel and prices | «حلل الأكونت ده»: إعلاناته، أعلى فيديوهاته، الفانل بتاعه |
 | [idea-test](skills/idea-test) | Marc Randolph style: find the riskiest assumption, design the cheapest real test, set go / change / stop numbers before it runs | «اختبر الفكرة»: أرخص تجربة حقيقية قبل ما تبني |
 | [country-supplements](skills/country-supplements) | Finds supplement brands actually sold in a given Gulf or Egyptian pharmacy and renders a bilingual client sheet (PDF) | «مكملات لدولة»: أسماء تجارية موجودة فعلا في البلد |
+| [human-writing](skills/human-writing) | Removes the tells of AI writing from captions, posts, scripts and emails, built from Wikipedia's "Signs of AI writing" and adapted for Egyptian Arabic (no tashkeel, no "مش X ده Y", no em dashes) | «شيل شكل الـ AI»: كلام يبان إن إنسان كاتبه |
 | [remotion-reel-tools](skills/remotion-reel-tools) | Lip-sync-exact reel editing helpers for Remotion: SRT to cues, lag measurement, AAC priming fix, SFX levelling, platform-safe cuts | أدوات مونتاج الريلز في Remotion |
 
 ## Install
